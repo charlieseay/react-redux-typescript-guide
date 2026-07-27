@@ -1,20 +1,60 @@
-# Contributing Guide
+# Contributing to This Guide
 
-## General
-1. Make sure you have read and understand the **Goals** section to be aligned with project goals.
-2. Before submitting a PR please comment in the relevant issue (or create a new one if it doesn't exist yet) to discuss all the requirements (this will prevent rejecting the PR and wasting your work). Additionally, ensure that you don’t work on issues that have already been assigned to the maintainers. You’ll be free to take up unassigned ones.
-3. All workflow scripts (prettier, linter, tests) must pass successfully (it is run automatically on CI and will fail on github checks).
+We welcome contributions to improve this guide! Whether it's fixing typos, adding examples, or suggesting new sections, your help makes this resource better for everyone.
 
-## Edit `README_SOURCE.md` to generate an updated `README.md`
-Don't edit `README.md` directly - it is generated automatically from `README_SOURCE.md` using an automated script.
-   - Use `sh ./generate-readme.sh` script to generate updated `README.md` (this will inject code examples using type-checked source files from the `/playground` folder)
-   - So to make changes in code examples edit source files in `/playground` folder
+## How to Contribute
 
-**Source code inject directives:**
-```
-# Inject code block with highlighter
-::codeblock='playground/src/components/fc-counter.tsx'::
+### Reporting Issues
 
-# Inject code block with highlighter and expander
-::expander='playground/src/components/fc-counter.usage.tsx'::
-```
+If you find:
+- Unclear explanations
+- Outdated information
+- Missing examples
+- Errors in code
+
+Please open an issue with:
+1. A clear title
+2. Description of the problem
+3. Current behavior vs. expected behavior
+4. Relevant code or section references
+
+### Submitting Changes
+
+1. **Fork the repository**
+2. **Create a feature branch** (`git checkout -b improve/my-improvement`)
+3. **Make your changes**
+   - Follow existing formatting
+   - Test code examples
+   - Keep explanations clear and concise
+4. **Commit with clear messages** (`git commit -am 'Add: new pattern for X'`)
+5. **Push to your fork** (`git push origin improve/my-improvement`)
+6. **Open a Pull Request** with description of changes
+
+## Guidelines
+
+### Code Examples
+
+- Must be complete and runnable
+- Include TypeScript types
+- Add comments for non-obvious parts
+- Show both correct and incorrect patterns when relevant
+
+### Documentation
+
+- Use clear, concise language
+- Include practical examples
+- Explain the "why" not just the "how"
+- Keep sections focused and organized
+
+### Quality Standards
+
+- All code examples must be tested
+- TypeScript must compile without errors
+- Follow existing style and formatting
+- Include relevant links and references
+
+## Recognition
+
+Contributors will be recognized in the CONTRIBUTORS.md file.
+
+Thank you for helping improve this guide!
